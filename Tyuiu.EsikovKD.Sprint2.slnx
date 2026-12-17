@@ -19,7 +19,11 @@
     <Project Path="Tyuiu.EsikovKD.Sprint2.Task3.V27.Test/Tyuiu.EsikovKD.Sprint2.Task3.V27.Test.csproj" />
     <Project Path="Tyuiu.EsikovKD.Sprint2.Task3.V27/Tyuiu.EsikovKD.Sprint2.Task3.V27.csproj" />
   </Folder>
-  <Folder Name="/Task4/" />
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task4.V17.Lib/Tyuiu.EsikovKD.Sprint2.Task4.V17.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task4.V17.Test/Tyuiu.EsikovKD.Sprint2.Task4.V17.Test.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task4.V17/Tyuiu.EsikovKD.Sprint2.Task4.V17.csproj" />
+  </Folder>
   <Folder Name="/Task5/" />
   <Folder Name="/Task6/" />
   <Folder Name="/Task7/" />

@@ -29,6 +29,10 @@
     <Project Path="Tyuiu.EsikovKD.Sprint2.Task5.V8.Test/Tyuiu.EsikovKD.Sprint2.Task5.V8.Test.csproj" />
     <Project Path="Tyuiu.EsikovKD.Sprint2.Task5.V8/Tyuiu.EsikovKD.Sprint2.Task5.V8.csproj" />
   </Folder>
-  <Folder Name="/Task6/" />
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task6.V10.Lib/Tyuiu.EsikovKD.Sprint2.Task6.V10.Lib.csproj" Id="cff32c1c-83e7-422c-803a-c8630e15c8b9" />
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task6.V10.Test/Tyuiu.EsikovKD.Sprint2.Task6.V10.Test.csproj" Id="c12ab4be-b16f-4b39-8027-601358b0c93e" />
+    <Project Path="Tyuiu.EsikovKD.Sprint2.Task6.V10/Tyuiu.EsikovKD.Sprint2.Task6.V10.csproj" Id="4896a748-f08f-4e1b-89cc-6c2646f5bdaf" />
+  </Folder>
   <Folder Name="/Task7/" />
 </Solution>
